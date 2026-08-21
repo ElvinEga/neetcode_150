@@ -1,3 +1,12 @@
+---
+tags:
+  - leetcode
+  - neetcode
+  - study-notes
+created: 2026-07-19
+updated: 2026-07-19
+---
+
 # Leetcode Notes
 
 Consolidated study notes from NeetCode YouTube clippings. Each problem includes the problem statement, key insight with LaTeX math, and code in Python, Go, Rust, and TypeScript.
@@ -377,6 +386,7 @@ class Solution:
         return sorted(s) == sorted(t)
 ```
 
+
 ```go
 func isAnagram(s string, t string) bool {
     if len(s) != len(t) {
@@ -397,7 +407,8 @@ func isAnagram(s string, t string) bool {
     }
     
     return true
-}```
+}
+```
 
 ```rust
 use std::collections::HashMap;
@@ -513,7 +524,8 @@ impl Solution {
         
         unreachable!()
     }
-}```
+}
+```
 
 ```typescript
 function twoSum(nums: number[], target: number): number[] {
@@ -626,7 +638,8 @@ impl Solution {
         
         map.into_values().collect()
     }
-}```
+}
+```
 
 ```typescript
 function groupAnagrams(strs: string[]): string[][] {
@@ -933,7 +946,8 @@ impl Solution {
         
         res
     }
-}```
+}
+```
 
 ```typescript
 function productExceptSelf(nums: number[]): number[] {
@@ -1079,7 +1093,8 @@ impl Solution {
         
         true
     }
-}```
+}
+```
 
 ```typescript
 function isValidSudoku(board: string[][]): boolean {
@@ -1234,7 +1249,8 @@ func (codec *Codec) Decode(strs string) []string {
 
 // Your Codec object will be instantiated and called as such:
 // var codec Codec
-// codec.Decode(codec.Encode(strs));```
+// codec.Decode(codec.Encode(strs));
+```
 
 ```rust
 struct Codec {}
@@ -1278,7 +1294,8 @@ impl Codec {
         
         res
     }
-}```
+}
+```
 
 ```typescript
 function encode(strs: string[]): string {
@@ -1504,7 +1521,8 @@ func isPalindrome(s string) bool {
 
 func isLetterOrDigit(s rune) bool {
 	return unicode.IsLetter(s) || unicode.IsDigit(s)
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -1524,7 +1542,8 @@ impl Solution {
 
         true
     }
-}```
+}
+```
 
 ```typescript
 function isPalindrome(s: string): boolean {
@@ -1908,7 +1927,8 @@ func max(a int, b int) int {
         return a;
     }
     return b;
-}```
+}
+```
 
 ```rust
 /**
@@ -2066,7 +2086,8 @@ func maxProfit(prices []int) int {
 	}
 
 	return res
-}```
+}
+```
 
 ```rust
 use std::cmp;
@@ -2807,7 +2828,8 @@ func maxSlidingWindow(nums []int, k int) []int {
 		r++
 	}
 	return output
-}```
+}
+```
 
 ```rust
 use std::collections::VecDeque;
@@ -3361,7 +3383,8 @@ func search(nums []int, target int) int {
         }
     }
     return -1
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -3613,7 +3636,8 @@ func (this *TimeMap) Get(key string, timestamp int) string {
  * obj := Constructor();
  * obj.Set(key,value,timestamp);
  * param_2 := obj.Get(key,timestamp);
- */```
+ */
+```
 
 ```rust
 use std::collections::HashMap;
@@ -4349,7 +4373,8 @@ func getAndPopLastOperand(stack []int) (int, int, []int) {
 	stack = stack[:len(stack)-2]
 
 	return a, b, stack
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -4613,7 +4638,8 @@ func dailyTemperatures(temperatures []int) []int {
         
     }
     return result
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -4631,7 +4657,8 @@ impl Solution {
         }
         res
     }
-}```
+}
+```
 
 ```typescript
 function dailyTemperatures(temperatures: number[]): number[] {
@@ -4715,7 +4742,8 @@ func carFleet(target int, position []int, speed []int) int {
 type carInfo struct {
 	pos int
 	spd int
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -4737,7 +4765,8 @@ impl Solution {
         }
         stack.len() as i32
     }
-}```
+}
+```
 
 ```typescript
 function carFleet(target: number, position: number[], speed: number[]): number {
@@ -4956,7 +4985,8 @@ func reverseList(head *ListNode) *ListNode {
 //     }
 //
 //     return prev
-// }```
+// }
+```
 
 ```rust
 impl Solution {
@@ -5081,7 +5111,8 @@ func mergeTwoLists(l1 *ListNode, l2 *ListNode) *ListNode {
 
 	result = result.Next
 	return result
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -5257,7 +5288,8 @@ func reverse(node *ListNode) *ListNode {
     }
     
     return prev
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -5710,7 +5742,8 @@ func addTwoNumbers(l1 *ListNode, l2 *ListNode) *ListNode {
 	}
 
 	return dummy.Next
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -5924,7 +5957,8 @@ func findDuplicate(nums []int) int {
         fast = nums[fast]
     }
     return slow
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -6663,7 +6697,8 @@ impl Solution {
         }
         prev
     }
-}```
+}
+```
 
 ```typescript
 /**
@@ -6771,7 +6806,8 @@ func invertTree(root *TreeNode) *TreeNode {
 	root.Right = left
 
 	return root
-}```
+}
+```
 
 ```rust
 use std::rc::Rc;
@@ -6860,7 +6896,8 @@ func maxDepth(root *TreeNode) int {
 	}
 
 	return right + 1
-}```
+}
+```
 
 ```rust
 use std::rc::Rc;
@@ -6978,7 +7015,8 @@ func max(a, b int) int {
 		return a
 	}
 	return b
-}```
+}
+```
 
 ```rust
 use std::rc::Rc;
@@ -7103,7 +7141,8 @@ func max(a, b int) int {
 		return a
 	}
 	return b
-}```
+}
+```
 
 ```rust
 use std::rc::Rc;
@@ -7199,7 +7238,8 @@ func isSameTree(p *TreeNode, q *TreeNode) bool {
 	}
 
 	return isSameTree(p.Left, q.Left) && isSameTree(p.Right, q.Right)
-}```
+}
+```
 
 ```rust
 use std::cell::RefCell;
@@ -7221,7 +7261,8 @@ impl Solution {
             _ => false,
         }
     }
-}```
+}
+```
 
 ```typescript
 /**
@@ -7316,7 +7357,8 @@ func equals(s *TreeNode, t *TreeNode) bool {
 	}
 
 	return equals(s.Left, t.Left) && equals(s.Right, t.Right)
-}```
+}
+```
 
 ```rust
 use std::rc::Rc;
@@ -7879,7 +7921,8 @@ func goodNodesUtil(root *TreeNode, parent int) int {
     res += goodNodesUtil(root.Right, max)
     
     return res
-}```
+}
+```
 
 ```rust
 use std::rc::Rc;
@@ -7989,7 +8032,8 @@ func isValid(root, min, max *TreeNode) bool {
 	}
 
 	return isValid(root.Left, min, root) && isValid(root.Right, root, max)
-}```
+}
+```
 
 ```rust
 use std::cell::RefCell;
@@ -8346,7 +8390,8 @@ func max(a, b int) int {
 	}
 
 	return b
-}```
+}
+```
 
 ```rust
 use std::rc::Rc;
@@ -9147,7 +9192,8 @@ impl Solution {
         }
         res
     }
-}```
+}
+```
 
 ```typescript
 function kClosest(points: number[][], k: number): number[][] {
@@ -9196,7 +9242,8 @@ class Solution:
 func findKthLargest(nums []int, k int) int {
 	sort.Ints(nums)
 	return nums[len(nums)-k]
-}```
+}
+```
 
 ```rust
 https://leetcode.com/problems/kth-largest-element-in-an-array/submissions/1012381844/
@@ -9381,7 +9428,8 @@ impl Solution {
         }
         time
     }
-}```
+}
+```
 
 ```typescript
 function leastInterval(tasks: string[], n: number): number {
@@ -11019,7 +11067,8 @@ impl Solution {
         }
         return true;
     }
-}```
+}
+```
 
 ```typescript
 function partition(s: string): string[][] {
@@ -11343,7 +11392,8 @@ impl Solution {
         backtrack(&mut chessboard, &mut result, 0, &directions);
         return result;
     }
-}```
+}
+```
 
 ```typescript
 //check if current state is valid
@@ -11583,7 +11633,8 @@ impl Trie {
 
 pub fn char_index(c: char) -> usize{
     c as usize - 'a' as usize
-}```
+}
+```
 
 ```typescript
 class TrieNode {
@@ -11820,7 +11871,8 @@ impl WordDictionary {
 
 pub fn char_index(c: char) -> usize{
     c as usize - 'a' as usize
-}```
+}
+```
 
 ```typescript
 class TrieNode {
@@ -12118,7 +12170,8 @@ impl Trie {
 
 pub fn char_index(c: char) -> usize{
     c as usize - 'a' as usize
-}```
+}
+```
 
 ```typescript
 class TrieNode {
@@ -12601,7 +12654,8 @@ func dfs(grid [][]int, row, col int) int {
 	grid[row][col] = 0
 
 	return dfs(grid, row+1, col) + dfs(grid, row-1, col) + dfs(grid, row, col+1) + dfs(grid, row, col-1) + 1
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -12993,7 +13047,8 @@ func dfs(board [][]byte, m int, n int) {
 	dfs(board, m-1, n)
 	dfs(board, m, n+1)
 	dfs(board, m, n-1)
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -14152,7 +14207,8 @@ impl Solution {
         }
         unreachable!()
     }
-}```
+}
+```
 
 ```typescript
 function findRedundantConnection(edges: number[][]): number[] {
@@ -15160,7 +15216,8 @@ func (h *IntHeap) Pop() interface{} {
 	x := old[n-1]
 	*h = old[:n-1]
 	return x
-}```
+}
+```
 
 ```rust
 use std::collections::BinaryHeap;
@@ -15384,7 +15441,8 @@ func (h *minHeap) Pop() interface{} {
 	l := (*h)[len(*h)-1]
 	*h = (*h)[:len(*h)-1]
 	return l
-}```
+}
+```
 
 ```rust
 use std::collections::BinaryHeap;
@@ -16183,7 +16241,8 @@ func min(x, y int) int {
 	}
 
 	return x
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -16416,7 +16475,8 @@ func climbStairs(n int) int {
 	}
 
 	return two
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -16491,7 +16551,8 @@ func min(x, y int) int {
 	}
 
 	return x
-}```
+}
+```
 
 ```rust
 //  time compexity : O(n)
@@ -16507,7 +16568,8 @@ impl Solution {
         
         cost[len - 1].min(cost[len - 2])
     }
-}```
+}
+```
 
 ```typescript
 function minCostClimbingStairs(cost: number[]): number {
@@ -16556,7 +16618,8 @@ func rob(nums []int) int {
     }
     
     return dp[len(dp)-1]
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -16649,7 +16712,8 @@ func max(a, b int) int {
     }
     
     return b
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -16870,7 +16934,8 @@ func countSubstrings(s string) int {
 		count += pal(i, i+1)
 	}
 	return count
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -17207,7 +17272,8 @@ func min(a int, b int) int {
         return a
     }
     return b
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -17431,7 +17497,8 @@ impl Solution {
     }
     tails.len() as i32
     }
-}```
+}
+```
 
 ```typescript
 function lengthOfLIS(nums: number[]): number {
@@ -17486,7 +17553,8 @@ func uniquePaths(m int, n int) int {
 	}
 
 	return dp[n-1]
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -17673,7 +17741,8 @@ func max(a int, b int) int {
         return a
     }
     return b
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -17760,7 +17829,8 @@ func findSum(nums []int, idx int, target int, memo map[string]int) int {
     memo[key] = res
     
     return res
-}```
+}
+```
 
 ```rust
 use std::collections::HashMap;
@@ -18153,7 +18223,7 @@ func change(amount int, coins []int) int {
 
 	return row[amount]
 }
-  ```
+```
 
 ```rust
 impl Solution {
@@ -18260,7 +18330,8 @@ func dfs(i, j int) bool {
 	
 	cache[[2]int{i, j}] = false
 	return false
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -19279,7 +19350,8 @@ func max(a int, b int) int {
         return a
     }
     return b
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -19352,7 +19424,8 @@ func canJump(nums []int) bool {
         }
     }
     return goal == 0
-}```
+}
+```
 
 ```rust
 pub fn can_jump(nums: Vec<i32>) -> bool {
@@ -19424,7 +19497,8 @@ func jump(nums []int) int {
     }
     
     return step
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -19523,7 +19597,8 @@ func canCompleteCircuit(gas []int, cost []int) int {
 	}
 
 	return res
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -19681,7 +19756,8 @@ func isNStraightHand(hand []int, groupSize int) bool {
 	}
 	return true
 
-}```
+}
+```
 
 ```rust
 use std::collections::BTreeMap;
@@ -19973,7 +20049,8 @@ func partitionLabels(s string) []int {
 	}
 
 	return res
-}```
+}
+```
 
 ```rust
 use std::collections::HashMap;
@@ -20274,7 +20351,8 @@ func max(a, b int) int {
 		return a
 	}
 	return b
-}```
+}
+```
 
 ```rust
 pub fn insert(intervals: Vec<Vec<i32>>, mut new_interval: Vec<i32>) -> Vec<Vec<i32>> {
@@ -20391,7 +20469,8 @@ func merge(intervals [][]int) [][]int {
 	}
 
 	return res
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -20498,7 +20577,8 @@ func min(i, j int) int {
 	} else {
 		return j
 	}
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -21169,7 +21249,8 @@ func rotate(matrix [][]int)  {
         right -= 1
         left += 1
     }
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -21469,7 +21550,8 @@ func setZeroes(matrix [][]int) {
 			matrix[i][0] = 0
 		}
 	}
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -21642,7 +21724,8 @@ func isHappy(n int) bool {
    }
     
 return false
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -21659,7 +21742,8 @@ impl Solution {
             }
         }
     }
-}```
+}
+```
 
 ```typescript
 function isHappy(n: number): boolean {
@@ -21725,7 +21809,8 @@ func plusOne(digits []int) []int {
     digits[0] = 1
     digits = append(digits, 0)
     return digits
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -22288,7 +22373,8 @@ func singleNumber(nums []int) int {
 	}
 
 	return res
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -22345,7 +22431,8 @@ func hammingWeight(num uint32) int {
         res += 1
     }
     return res
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -22414,7 +22501,8 @@ func countBits(n int) []int {
         dp[i] = 1 + dp[i - offset]
     }
     return dp
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -22498,7 +22586,8 @@ func reverseBits(num uint32) uint32 {
         res = res | (bit << (31 - i))
     }
     return res
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -22556,7 +22645,8 @@ func missingNumber(nums []int) int {
         res += i - nums[i]
     }
     return res
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -22614,7 +22704,8 @@ func getSum(a int, b int) int {
         b = temp 
     }
     return a
-}```
+}
+```
 
 ```rust
 impl Solution {
@@ -22698,7 +22789,8 @@ func reverse(x int) int {
 	}
 
 	return num
-}```
+}
+```
 
 ```rust
 use std::i32::{MAX, MIN};
@@ -22722,7 +22814,8 @@ impl Solution {
         }
         res
     }
-}```
+}
+```
 
 ```typescript
 const reverse = (x: number): number => {
